@@ -1,4 +1,3 @@
---[[ INORHUB_CORE_SIG ]]
 local G = (function() local ok, g = pcall(function() return getgenv and getgenv() end) return ok and g or nil end)()
 if not (G and G.INORHUB_NO_AUTOSTART == true) then
 error("[KatalogCore] Core tidak dapat dijalankan sendiri. Jalankan Katalog.lua (Main).", 0)
